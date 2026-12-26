@@ -1,0 +1,15 @@
+{
+  "originHash" : "89abdc45353c9bfd0b5b6deba69cd30abe11e597a4c2e3bc0a3e83b3b0eca83f",
+  "pins" : [
+    {
+      "identity" : "swiftui-window-overlay",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sunghyun-k/swiftui-window-overlay.git",
+      "state" : {
+        "revision" : "0a14ecc5b20b68030f885c2d6e05218970891d94",
+        "version" : "1.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}

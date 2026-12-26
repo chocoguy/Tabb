@@ -10,7 +10,15 @@
       "Base",
     ],
   },
+  "packages": [
+    {
+      "kind": "local",
+      "path": "../swiftui-toasts",
+    },
+  ],
   "files": [
+    { "path": "README.md", "target-membership": [ "Tabb/resources" ] },
+    { "path": "Todos.md", "target-membership": [ "Tabb/resources" ] },
     { "kind": "folder", "path": "Tabb", "target-membership": [ "Tabb" ] },
     {
       "kind": "group",
@@ -31,8 +39,14 @@
         "frameworks",
         "resources",
       ],
+      "package-product-members": [
+        {
+          "product-name": "Toasts",
+          "build-phase": { "build-phase": "frameworks" },
+        },
+      ],
       "build-settings": {
-        "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
+        "ASSETCATALOG_COMPILER_APPICON_NAME": "tabb-icon",
         "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
         "CODE_SIGN_STYLE": "Automatic",
         "CURRENT_PROJECT_VERSION": "1",

@@ -1,0 +1,130 @@
+{
+  "fill" : {
+    "linear-gradient" : [
+      "srgb:1.00000,1.00000,1.00000,1.00000",
+      "srgb:0.69990,0.86884,1.00000,1.00000"
+    ],
+    "orientation" : {
+      "start" : {
+        "x" : 0.5,
+        "y" : 1
+      },
+      "stop" : {
+        "x" : 0.5,
+        "y" : 0
+      }
+    }
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "image-name" : "path1-4-3.svg",
+          "name" : "path1-4-3",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              -23.00975860433539,
+              154.2317056820384
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    },
+    {
+      "layers" : [
+
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    },
+    {
+      "layers" : [
+        {
+          "image-name" : "path1-3-6.svg",
+          "name" : "path1-3-6",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              143.86466682069317,
+              -109.76829431796159
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    },
+    {
+      "layers" : [
+        {
+          "image-name" : "path1-1.svg",
+          "name" : "path1-1",
+          "position" : {
+            "scale" : 0.76,
+            "translation-in-points" : [
+              -160.00973667993242,
+              -144.7682943179616
+            ]
+          }
+        },
+        {
+          "image-name" : "TabbLogo.svg",
+          "name" : "TabbLogo",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              -38.60552972282278,
+              -20.76829431796159
+            ]
+          }
+        },
+        {
+          "image-name" : "path1-48.svg",
+          "name" : "path1-48",
+          "position" : {
+            "scale" : 0.78,
+            "translation-in-points" : [
+              -2.3433371097780764e-05,
+              -393.11728795054216
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}
