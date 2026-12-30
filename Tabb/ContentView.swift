@@ -8,14 +8,16 @@
 import SwiftUI
 
 struct ContentView: View {
+    
+    
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        if horizontalSizeClass == .regular {
+            SideNav()
+        } else {
+            PhoneNav()
         }
-        .padding()
     }
 }
 
